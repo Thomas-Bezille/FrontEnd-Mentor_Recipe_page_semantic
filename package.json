@@ -1,0 +1,25 @@
+{
+  "name": "recipe-page-main",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "sass": "sass --watch scss/style.scss css/style.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thomas-Bezille/FrontEnd-Mentor_Recipe_page_semantic.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Thomas-Bezille/FrontEnd-Mentor_Recipe_page_semantic/issues"
+  },
+  "homepage": "https://github.com/Thomas-Bezille/FrontEnd-Mentor_Recipe_page_semantic#readme",
+  "dependencies": {
+    "sass": "^1.99.0"
+  }
+}
