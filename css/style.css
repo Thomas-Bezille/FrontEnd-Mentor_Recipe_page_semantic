@@ -121,4 +121,18 @@ header .preparation ul {
   font-size: 0.8rem;
 }
 
+@media screen and (min-width: 992px) {
+  .container {
+    margin: 6rem auto 4rem;
+    border-radius: 1.5rem;
+    overflow: hidden;
+  }
+  .container img {
+    display: block;
+    width: 90%;
+    margin: 2.5rem auto;
+    border-radius: 1rem;
+  }
+}
+
 /*# sourceMappingURL=style.css.map */
